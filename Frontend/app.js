@@ -1,5 +1,3 @@
-const { error } = require("node:console");
-
 async function getMessage(){
     try{
         const response = await fetch(
