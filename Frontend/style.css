@@ -1,7 +1,16 @@
-*{
-    background-color: gray;
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
 }
-div{
-    background-color: black;
-    color: white;
+
+.container {
+    padding: 40px 60px;
+    background: white;
+    border-radius: 12px;
+    text-align: center;
 }
