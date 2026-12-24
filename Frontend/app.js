@@ -11,7 +11,7 @@ async function getMessage(){
     }
     catch(error){
         document.getElementById('message').textContent = "Something went wrong";
-        console.log(error);
+        console.error(error);
     }
 }
 getMessage();
