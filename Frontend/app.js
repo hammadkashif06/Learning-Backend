@@ -1,7 +1,7 @@
 async function getMessage(){
     try{
         const response = await fetch(
-            'https://backend-nine-pearl-x47f0juh4x.vercel.app/'
+            'https://backend-nine-pearl-x47f0juh4x.vercel.app/api/message'
         );
         if(!response.ok){
             throw new Error("Backend Request Failed");
